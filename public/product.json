@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Kopi Luwak",
+    "price": 120000,
+    "stock": 10,
+    "image": "/images/kopi1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "T-Shirt Lokal",
+    "price": 75000,
+    "stock": 25,
+    "image": "/images/tee1.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Laptop Murah",
+    "price": 4500000,
+    "stock": 5,
+    "image": "/images/laptop1.jpg"
+  }
+]
